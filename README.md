@@ -1,98 +1,106 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09060f,50:8f3cff,100:ff4fd8&height=220&section=header&text=CRAFTY%20PRODUCTIONS&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Development%20%7C%20Software%20Engineering&descAlignY=62" alt="Crafty Productions" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=FF4FD8&center=true&vCenter=true&width=650&lines=Independent+Game+Developer;Building+Games+with+Unreal+Engine;Creating+Software+and+Developer+Tools" alt="Developer introduction" />
-</p>
+<div align="center">
 
-<p align="center"><a href="https://github.com/Craftyoff2"><img src="https://avatars.githubusercontent.com/u/191284625?v=4" width="110" alt="Crafty profile picture" /></a></p>
+<img src="assets/stats/header.svg" alt="Crafty Productions — Game Development and Software Engineering" width="100%" />
 
-<p align="center">
-  <a href="https://craftyoff2.github.io/Crafty_Productions/"><img src="https://img.shields.io/badge/Website-Crafty_Productions-ff4fd8?style=for-the-badge" alt="Website" /></a>
-  <a href="https://github.com/Craftyoff2?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-8f3cff?style=for-the-badge&logo=github" alt="Repositories" /></a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Craftyoff2.Craftyoff2" alt="Profile visits" />
-</p>
+<a href="https://github.com/Craftyoff2"><img src="https://avatars.githubusercontent.com/u/191284625?v=4" width="112" alt="Crafty profile picture" /></a>
 
-## 01 / About me
+### Independent Game Developer · Software Creator · Creative Technologist
 
-I'm Crafty, an independent game and software developer behind **Crafty Productions**. I create fantasy worlds, desktop applications, developer tools and Minecraft projects.
+[![Website](https://img.shields.io/badge/WEBSITE-Crafty_Productions-ff4fd8?style=for-the-badge)](https://craftyoff2.github.io/Crafty_Productions/)
+[![Projects](https://img.shields.io/badge/GITHUB-My_Projects-8f3cff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Craftyoff2?tab=repositories)
+[![Steam](https://img.shields.io/badge/STEAM-Guardian_of_the_Hill-ff4fd8?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/4468890/)
 
-## 02 / Featured projects
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Craftyoff2.Craftyoff2" alt="Profile visits" />
 
-| Project | Focus |
+</div>
+
+## ✦ 01 / ABOUT ME
+
+Hey! I'm **Crafty**, an independent game and software developer behind **Crafty Productions**.
+I work on fantasy games, Unreal Engine projects, desktop applications, developer utilities and Minecraft mods. I enjoy turning big ideas into interactive experiences.
+
+> `> BUILDING WORLDS • SHIPPING TOOLS • LEARNING EVERY DAY_`
+
+## ✦ 02 / FEATURED PROJECTS
+
+| Project | Description |
 | :--- | :--- |
-| [**Guardian of the Hill: Birth of a Legend**](https://store.steampowered.com/app/4468890/) | Celtic-inspired open-world fantasy RPG built in Unreal Engine |
-| [**CLicense / Welded**](https://github.com/Craftyoff2/Welded) | Educational practice software |
-| **DEVCore** | Developer productivity tools |
-| **CP Concept Studio** | Game concept art and presentation tooling |
-| **CPFramework Hub** | Launcher and project ecosystem |
-| **ORBIT** | Desktop AI assistant concept |
-| **Wrath of Remnant** | Minecraft mod development |
+| [**Guardian of the Hill: Birth of a Legend**](https://store.steampowered.com/app/4468890/) | Celtic-inspired open-world fantasy RPG developed with Unreal Engine. |
+| [**CLicense / Welded**](https://github.com/Craftyoff2/Welded) | Interactive licence and exam preparation software. |
+| **DEVCore** | Desktop productivity and development tools. |
+| **CP Concept Studio** | Game concept art and presentation tooling. |
+| **CPFramework Hub** | Custom project launcher and software ecosystem. |
+| **ORBIT** | Desktop AI assistant concept. |
+| **Wrath of Remnant** | Minecraft mod development. |
 
-## 03 / Technology & tools
+## ✦ 03 / TECH STACK
 
-### Languages & web
+**Languages & Web**
 
-<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,py,cpp,cs,java,lua,html,css,react,tailwind,nodejs,npm,electron&perline=7&theme=dark" alt="Languages & web" /></p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,cs,java,lua,html,css,react,tailwind,nodejs,npm,electron&perline=7&theme=dark" alt="Languages and web technology icons" />
+</div>
 
-### Game development
+**Game Development**
 
-<p align="center"><img src="https://skillicons.dev/icons?i=unreal,unity,godot,gamemakerstudio&perline=7&theme=dark" alt="Game development" /></p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=unreal,unity,godot,gamemakerstudio&perline=7&theme=dark" alt="Game development icons" />
+</div>
 
-### Development & cloud
+**Developer Tools & Cloud**
 
-<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,eclipse,bash,powershell,aws,gcp,replit,codepen,discordjs&perline=7&theme=dark" alt="Development & cloud" /></p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,eclipse,bash,powershell,aws,gcp,replit,codepen,discordjs&perline=7&theme=dark" alt="Developer tool icons" />
+</div>
 
-### Creative software
+**Creative Software**
 
-<p align="center"><img src="https://skillicons.dev/icons?i=ae,pr,ps,ai,au,xd,gimp&perline=7&theme=dark" alt="Creative software" /></p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=ae,pr,ps,ai,au,xd,gimp&perline=7&theme=dark" alt="Design and media creation icons" />
+</div>
 
-### Platforms & other tools
+**More:** Android · OpenGL · Canva · Chrome · Firefox · Opera · Oracle · ABB RobotStudio
 
-<p align="center"><img src="https://skillicons.dev/icons?i=androidstudio&perline=7&theme=dark" alt="Platforms & other tools" /></p>
+## ✦ 04 / GITHUB ANALYTICS
 
-### Additional tools
+<!-- These SVGs are generated inside THIS repository by GitHub Actions.
+     They are not dependent on github-readme-stats.vercel.app. -->
 
-![OpenGL](https://img.shields.io/badge/OpenGL-8f3cff?style=flat-square) ![Chrome](https://img.shields.io/badge/Chrome-8f3cff?style=flat-square) ![Firefox](https://img.shields.io/badge/Firefox-8f3cff?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-8f3cff?style=flat-square) ![ABB RobotStudio](https://img.shields.io/badge/ABB%20RobotStudio-8f3cff?style=flat-square) ![Google](https://img.shields.io/badge/Google-8f3cff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8f3cff?style=flat-square) ![Opera](https://img.shields.io/badge/Opera-8f3cff?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle-8f3cff?style=flat-square) ![Instagram](https://img.shields.io/badge/Instagram-8f3cff?style=flat-square) ![Twitter](https://img.shields.io/badge/Twitter-8f3cff?style=flat-square) 
+<div align="center">
 
-## 04 / GitHub analytics
+<img src="assets/stats/github-stats.svg" width="59%" alt="GitHub profile statistics" />
+<img src="assets/stats/top-languages.svg" width="40%" alt="Top repository languages" />
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Craftyoff2&show_icons=true&theme=dark&bg_color=100b18&text_color=e9dff5&title_color=ff4fd8&icon_color=8f3cff&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Craftyoff2&layout=compact&langs_count=10&theme=dark&bg_color=100b18&text_color=e9dff5&title_color=ff4fd8&hide_border=true" alt="Top languages" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Craftyoff2&theme=dark&ring=ff4fd8&fire=ff4fd8&currStreakLabel=ff4fd8&hide_border=true" alt="Contribution streak" />
-</p>
+<img src="assets/stats/activity-graph.svg" width="100%" alt="GitHub activity over the last 90 days" />
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Craftyoff2&bg_color=100b18&color=ff4fd8&line=8f3cff&point=ffffff&area=true&hide_border=true)](https://github.com/Craftyoff2)
+<img src="assets/stats/milestones.svg" width="100%" alt="Public GitHub profile milestones" />
 
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=Craftyoff2&theme=dracula&no-frame=true&column=4" alt="GitHub trophies" /></p>
+<img src="https://streak-stats.demolab.com?user=Craftyoff2&theme=dark&ring=ff4fd8&fire=ff4fd8&currStreakLabel=ff4fd8&hide_border=true" alt="GitHub contribution streak" />
 
-## 05 / Contribution animations
+</div>
 
-<!-- Enable these after the workflow has successfully generated the files.
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/snake.svg" alt="Contribution snake" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/pacman-contribution-graph-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/pacman-contribution-graph.svg" alt="Pac-Man contributions" />
-</picture>
+<sub>Stats are refreshed daily using GitHub Actions. Languages reflect bytes across public, non-fork repositories, rather than proficiency. Yearly contributions and the 90-day activity chart use GitHub's contribution calendar. Milestones are custom profile metrics, not official GitHub awards.</sub>
+
+## ✦ 05 / CONTRIBUTIONS
+
+[**See the full contribution calendar →**](https://github.com/Craftyoff2#contribution-activity)
+
+<!-- Optional: uncomment only after your own snake or Pac-Man workflow has produced files.
+![Contribution snake](https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/snake.svg)
 -->
 
-[View my contributions on GitHub](https://github.com/Craftyoff2#contribution-activity)
+## ✦ 06 / FIND ME ONLINE
 
-## 06 / Connect with me
+<div align="center">
 
-<p align="center">
-  <a href="https://x.com/Crafty_Official"><img src="https://img.shields.io/badge/X-8f3cff?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://discord.gg/PcY4Y55eQf"><img src="https://img.shields.io/badge/Discord-8f3cff?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://codesandbox.io/u/craftyz__"><img src="https://img.shields.io/badge/CodeSandbox-8f3cff?style=for-the-badge&logo=codesandbox&logoColor=white" alt="CodeSandbox" /></a>
-  <a href="https://www.instagram.com/crafty.productions"><img src="https://img.shields.io/badge/Instagram-8f3cff?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.youtube.com/@Craftyz__"><img src="https://img.shields.io/badge/YouTube-8f3cff?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://open.spotify.com/user/31vevuue4m6hgwiz4msyfb57ca74"><img src="https://img.shields.io/badge/Spotify-8f3cff?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
-</p>
+[![Website](https://img.shields.io/badge/Website-ff4fd8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://craftyoff2.github.io/Crafty_Productions/)
+[![YouTube](https://img.shields.io/badge/YouTube-8f3cff?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Craftyz__)
+[![Instagram](https://img.shields.io/badge/Instagram-ff4fd8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/crafty.productions)
+[![Discord](https://img.shields.io/badge/Discord-8f3cff?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PcY4Y55eQf)
+[![X](https://img.shields.io/badge/X-ff4fd8?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Crafty_Official)
+[![CodeSandbox](https://img.shields.io/badge/CodeSandbox-8f3cff?style=for-the-badge&logo=codesandbox&logoColor=white)](https://codesandbox.io/u/craftyz__)
+[![Spotify](https://img.shields.io/badge/Spotify-ff4fd8?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31vevuue4m6hgwiz4msyfb57ca74)
 
-<!-- Optional Spotify widget: enable only after registering your Spotify account with the widget provider.
-<p align="center"><a href="https://open.spotify.com/user/31vevuue4m6hgwiz4msyfb57ca74"><img src="https://spotify-recently-played-readme.vercel.app/api?user=31vevuue4m6hgwiz4msyfb57ca74&count=5&unique=true" alt="Recently played" /></a></p>
--->
+**© Crafty Productions · Crafted with code and creativity**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09060f,50:8f3cff,100:ff4fd8&height=100&section=footer" alt="" />
+</div>

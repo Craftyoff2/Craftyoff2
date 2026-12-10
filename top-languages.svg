@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="232" viewBox="0 0 480 232" role="img" aria-label="TOP // LANGUAGES">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FF4FD8"/><stop offset="1" stop-color="#8F3CFF"/></linearGradient></defs>
+<rect width="480" height="232" rx="17" fill="#100B18" stroke="#43245A" stroke-width="2"/><rect x="1" y="1" width="478" height="5" rx="2.5" fill="url(#g)"/>
+<text x="28" y="44" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#FF4FD8">TOP // LANGUAGES</text>
+<text x="28" y="126" font-family="Arial,sans-serif" font-size="18" fill="#F7EFFF">Waiting for first GitHub Actions run</text>
+<text x="28" y="154" font-family="Arial,sans-serif" font-size="12" fill="#BDAACA">Actions → Update Profile Stats → Run workflow</text></svg>
