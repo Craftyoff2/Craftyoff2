@@ -1,183 +1,98 @@
-<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09060f,50:8f3cff,100:ff4fd8&height=220&section=header&text=CRAFTY%20PRODUCTIONS&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Development%20%7C%20Software%20Engineering&descAlignY=62" alt="Crafty Productions" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=FF4FD8&center=true&vCenter=true&width=650&lines=Independent+Game+Developer;Building+Games+with+Unreal+Engine;Creating+Software+and+Developer+Tools" alt="Developer introduction" />
+</p>
 
-###
+<p align="center"><a href="https://github.com/Craftyoff2"><img src="https://avatars.githubusercontent.com/u/191284625?v=4" width="110" alt="Crafty profile picture" /></a></p>
 
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
+<p align="center">
+  <a href="https://craftyoff2.github.io/Crafty_Productions/"><img src="https://img.shields.io/badge/Website-Crafty_Productions-ff4fd8?style=for-the-badge" alt="Website" /></a>
+  <a href="https://github.com/Craftyoff2?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-8f3cff?style=for-the-badge&logo=github" alt="Repositories" /></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Craftyoff2.Craftyoff2" alt="Profile visits" />
+</p>
 
-###
+## 01 / About me
 
-<div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="60" alt="aftereffects logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="60" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codepen/codepen-original.svg" height="60" alt="codepen logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="60" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original.svg" height="60" alt="electron logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firefox/firefox-original.svg" height="60" alt="firefox logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="60" alt="gimp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="60" alt="godot logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="60" alt="google logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="60" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="60" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="60" alt="opengl logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opera/opera-original.svg" height="60" alt="opera logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="60" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="60" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="60" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="60" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xd/xd-plain.svg" height="60" alt="xd logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bots" height="60" alt="abbrobotstudio logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ae" height="60" alt="adobeaftereffects logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pr" height="60" alt="adobepremierepro logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ps" height="60" alt="adobephotoshop logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ai" height="60" alt="adobeillustrator logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=au" height="60" alt="adobeaudition logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="60" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=eclipse" height="60" alt="eclipseide logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gamemakerstudio" height="60" alt="gamemakerstudio logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="60" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=instagram" height="60" alt="instagram logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=lua" height="60" alt="lua logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="60" alt="powershell logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=replit" height="60" alt="replit logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=twitter" height="60" alt="twitter logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/android/3DDC84" height="60" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="60" alt="chrome logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=unreal" height="60" alt="unrealengine logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/discordjs/discordjs-original.svg" height="60" alt="discordjs logo"  />
-</div>
+I'm Crafty, an independent game and software developer behind **Crafty Productions**. I create fantasy worlds, desktop applications, developer tools and Minecraft projects.
 
-###
+## 02 / Featured projects
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=Craftyoff2.Craftyoff2&"  />
-</div>
+| Project | Focus |
+| :--- | :--- |
+| [**Guardian of the Hill: Birth of a Legend**](https://store.steampowered.com/app/4468890/) | Celtic-inspired open-world fantasy RPG built in Unreal Engine |
+| [**CLicense / Welded**](https://github.com/Craftyoff2/Welded) | Educational practice software |
+| **DEVCore** | Developer productivity tools |
+| **CP Concept Studio** | Game concept art and presentation tooling |
+| **CPFramework Hub** | Launcher and project ecosystem |
+| **ORBIT** | Desktop AI assistant concept |
+| **Wrath of Remnant** | Minecraft mod development |
 
-###
+## 03 / Technology & tools
 
-<div data-importer="socials" align="center">
-  <a href="https://x.com/Crafty_Official" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-  <a href="https://discord.gg/PcY4Y55eQf" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
-  <a href="https://codesandbox.io/u/craftyz__" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Codesandbox&logo=codesandbox&label=&color=040404&logoColor=DBDBDB&labelColor=&style=for-the-badge" height="25" alt="codesandbox logo"  />
-  </a>
-  <a href="https://www.instagram.com/crafty.productions?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=itch.io&logo=itch&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="itch logo"  />
-  <a href="https://open.spotify.com/user/31vevuue4m6hgwiz4msyfb57ca74?si=a1815323ee684ed1" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Spotify&logo=spotify&label=&color=000000&logoColor=1DB954&labelColor=&style=for-the-badge" height="25" alt="spotify logo"  />
-  </a>
-  <a href="https://craftyoff2.github.io/Crafty_Productions/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Visual%20Studio%20Marketplace&logo=visualstudio&label=&color=e2165e&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="visualstudio logo"  />
-  </a>
-  <a href="https://www.youtube.com/@Craftyz__" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  </a>
-</div>
+### Languages & web
 
-###
+<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,py,cpp,cs,java,lua,html,css,react,tailwind,nodejs,npm,electron&perline=7&theme=dark" alt="Languages & web" /></p>
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=Craftyoff2&locale=en&mode=weekly&theme=dark&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/trophy-output/trophy.svg?theme=darkhub&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/activity-graph-output/activity-graph.svg?radius=16&theme=redical&area=true&order=5&hide_border=false&hide_title=false" height="300" alt="activity-graph graph"  />
-</div>
+### Game development
 
-###
+<p align="center"><img src="https://skillicons.dev/icons?i=unreal,unity,godot,gamemakerstudio&perline=7&theme=dark" alt="Game development" /></p>
 
-<br clear="both">
+### Development & cloud
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/pacman-output/pacman-contribution-graph.svg?game=pacman">
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,eclipse,bash,powershell,aws,gcp,replit,codepen,discordjs&perline=7&theme=dark" alt="Development & cloud" /></p>
+
+### Creative software
+
+<p align="center"><img src="https://skillicons.dev/icons?i=ae,pr,ps,ai,au,xd,gimp&perline=7&theme=dark" alt="Creative software" /></p>
+
+### Platforms & other tools
+
+<p align="center"><img src="https://skillicons.dev/icons?i=androidstudio&perline=7&theme=dark" alt="Platforms & other tools" /></p>
+
+### Additional tools
+
+![OpenGL](https://img.shields.io/badge/OpenGL-8f3cff?style=flat-square) ![Chrome](https://img.shields.io/badge/Chrome-8f3cff?style=flat-square) ![Firefox](https://img.shields.io/badge/Firefox-8f3cff?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-8f3cff?style=flat-square) ![ABB RobotStudio](https://img.shields.io/badge/ABB%20RobotStudio-8f3cff?style=flat-square) ![Google](https://img.shields.io/badge/Google-8f3cff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8f3cff?style=flat-square) ![Opera](https://img.shields.io/badge/Opera-8f3cff?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle-8f3cff?style=flat-square) ![Instagram](https://img.shields.io/badge/Instagram-8f3cff?style=flat-square) ![Twitter](https://img.shields.io/badge/Twitter-8f3cff?style=flat-square) 
+
+## 04 / GitHub analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Craftyoff2&show_icons=true&theme=dark&bg_color=100b18&text_color=e9dff5&title_color=ff4fd8&icon_color=8f3cff&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Craftyoff2&layout=compact&langs_count=10&theme=dark&bg_color=100b18&text_color=e9dff5&title_color=ff4fd8&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Craftyoff2&theme=dark&ring=ff4fd8&fire=ff4fd8&currStreakLabel=ff4fd8&hide_border=true" alt="Contribution streak" />
+</p>
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Craftyoff2&bg_color=100b18&color=ff4fd8&line=8f3cff&point=ffffff&area=true&hide_border=true)](https://github.com/Craftyoff2)
+
+<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=Craftyoff2&theme=dracula&no-frame=true&column=4" alt="GitHub trophies" /></p>
+
+## 05 / Contribution animations
+
+<!-- Enable these after the workflow has successfully generated the files.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/snake.svg" alt="Contribution snake" />
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/output/pacman-contribution-graph.svg" alt="Pac-Man contributions" />
+</picture>
+-->
 
-###
+[View my contributions on GitHub](https://github.com/Craftyoff2#contribution-activity)
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/Craftyoff2/Craftyoff2/snake-output/snake.svg" alt="Snake animation" />
+## 06 / Connect with me
 
-###
+<p align="center">
+  <a href="https://x.com/Crafty_Official"><img src="https://img.shields.io/badge/X-8f3cff?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://discord.gg/PcY4Y55eQf"><img src="https://img.shields.io/badge/Discord-8f3cff?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://codesandbox.io/u/craftyz__"><img src="https://img.shields.io/badge/CodeSandbox-8f3cff?style=for-the-badge&logo=codesandbox&logoColor=white" alt="CodeSandbox" /></a>
+  <a href="https://www.instagram.com/crafty.productions"><img src="https://img.shields.io/badge/Instagram-8f3cff?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@Craftyz__"><img src="https://img.shields.io/badge/YouTube-8f3cff?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://open.spotify.com/user/31vevuue4m6hgwiz4msyfb57ca74"><img src="https://img.shields.io/badge/Spotify-8f3cff?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
+</p>
 
-<div data-importer="music" align="center">
-  <a href="https://open.spotify.com/user/Crafty Official">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=Crafty%20Official&count=10&unique=true" alt="Spotify recently played"  />
-  </a>
-</div>
+<!-- Optional Spotify widget: enable only after registering your Spotify account with the widget provider.
+<p align="center"><a href="https://open.spotify.com/user/31vevuue4m6hgwiz4msyfb57ca74"><img src="https://spotify-recently-played-readme.vercel.app/api?user=31vevuue4m6hgwiz4msyfb57ca74&count=5&unique=true" alt="Recently played" /></a></p>
+-->
 
-###
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
-
-###
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09060f,50:8f3cff,100:ff4fd8&height=100&section=footer" alt="" />
