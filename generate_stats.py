@@ -19,7 +19,7 @@ import urllib.request
 
 USER = os.getenv('PROFILE_USER', 'Craftyoff2')
 TOKEN = os.getenv('GITHUB_TOKEN', '')
-OUT = Path(__file__).resolve().parents[1] / 'assets' / 'stats'
+OUT = Path(__file__).resolve().parent
 OUT.mkdir(parents=True, exist_ok=True)
 
 BG = '#100B18'
